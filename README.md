@@ -1,3 +1,9 @@
+📂 Repositories
+
+1. Auth Service: https://github.com/Bikash2448/Stock_Analysis_Backend
+2. Market Data Service: https://github.com/Bikash2448/Stock_Analysis_Python_Backend
+3. Frontend: https://github.com/Bikash2448/Stock_Analysis_Fronted
+
 📖 Description
 
 A full-stack stock market dashboard with a Node.js authentication service and a FastAPI-based financial data service. The system provides secure user authentication and real-time market data integration using external financial APIs.
@@ -28,14 +34,6 @@ JWT Authentication
 React.js
 
 External APIs (NSE, Yahoo Finance)
-
-📂 Repositories
-
-🔐 Auth Service: [Auth Repo Link]
-
-📊 Market Data Service: [FastAPI Repo Link]
-
-💻 Frontend: [Frontend Repo Link]
 
 ✨ Features
 
